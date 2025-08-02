@@ -1,0 +1,115 @@
+
+body{
+    background-image: url(dirt-2.0_bg.png);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+
+.menu li{
+    position: relative;
+    text-decoration: none;
+    display: inline-block;
+    left: 880px;
+   
+}
+
+a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 10px;
+    transition: all 0.3s;
+}
+
+a:hover{
+    color: red;
+ 
+}
+
+.f1{
+    position: relative;
+    left: 10px;
+    top: -270px;
+}
+
+
+
+p{
+    color: rgb(255, 255, 255);
+    position: relative;
+    top: 50px;
+    width: 700px;
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    left: 22px;
+}
+
+.botom{
+    background-color: red;
+    color: white;
+    text-align: center;
+    position: relative;
+    top: 40px;
+    width: 200px;
+    height: 30px;
+    border-radius: 10px;
+    transition: all 0.8s;
+    border: solid white 3px;
+    left: 22px;
+}
+
+
+.botom:hover{
+    background-color: white;
+   
+}
+
+
+video {
+    position: relative;
+    width: 500px;
+    top: 90px;
+    left: -100px;
+}
+
+.auto1{
+   width: 200px;
+   position: relative;
+   top: -350px;
+   left: 1000px;
+}
+
+.auto1{
+    animation: mever-derecha-izquierda 2s 1;
+    animation-fill-mode: forwards;
+}
+
+@keyframes mever-derecha-izquierda{
+    from{
+        transform: translatex(10px);
+    }
+  to{
+    transform: translateX(-200px);
+  }
+  
+}
+
+
+
+p{
+    animation: mever-arriba-abajo 2s 1;
+    animation-fill-mode: forwards;
+}
+
+@keyframes mever-arriba-abajo{
+    from{
+        transform: translatey(1px);
+    }
+  to{
+    transform: translatey(50px);
+  }
+  
+}
